@@ -49,15 +49,15 @@ const plugin: BackstagePlugin = {
     },
   ],
   nav: [
-    { path: '/backstage/migrations', labelKey: 'nav.backstageMigrations', icon: DatabaseBackup, superAdminOnly: true, groupKey: 'navGroup.database', feature: 'backstage_migrations' },
-    { path: '/sql-workbench', labelKey: 'nav.sqlWorkbench', icon: Database, permission: 'sql_workbench.read', groupKey: 'navGroup.database', feature: 'sql_workbench' },
-    { path: '/db-objects', labelKey: 'nav.dbObjectFleet', icon: Layers, permission: 'sql_workbench.read', groupKey: 'navGroup.database', feature: 'sql_workbench' },
-    { path: '/backstage/database-pools', labelKey: 'nav.databasePools', icon: Server, permission: 'database_pool.read', groupKey: 'navGroup.database', feature: 'database_pools' },
+    { path: '/backstage/migrations', labelKey: 'nav.backstageMigrations', icon: DatabaseBackup, superAdminOnly: true, groupKey: 'navGroup.database', feature: 'backstage_migrations', order: 10 },
+    { path: '/sql-workbench', labelKey: 'nav.sqlWorkbench', icon: Database, permission: 'sql_workbench.read', groupKey: 'navGroup.database', feature: 'sql_workbench', order: 20 },
+    { path: '/db-objects', labelKey: 'nav.dbObjectFleet', icon: Layers, permission: 'sql_workbench.read', groupKey: 'navGroup.database', feature: 'sql_workbench', order: 30 },
+    { path: '/backstage/database-pools', labelKey: 'nav.databasePools', icon: Server, permission: 'database_pool.read', groupKey: 'navGroup.database', feature: 'database_pools', order: 40 },
   ],
   features: [
-    { key: 'backstage_migrations', labelKey: 'nav.backstageMigrations', groupKey: 'navGroup.database', defaultState: 'active' },
-    { key: 'sql_workbench', labelKey: 'nav.sqlWorkbench', groupKey: 'navGroup.database', defaultState: 'active' },
-    { key: 'database_pools', labelKey: 'nav.databasePools', groupKey: 'navGroup.database', defaultState: 'active' },
+    { key: 'backstage_migrations', labelKey: 'nav.backstageMigrations', groupKey: 'navGroup.database', defaultState: 'active', order: 10 },
+    { key: 'sql_workbench', labelKey: 'nav.sqlWorkbench', groupKey: 'navGroup.database', defaultState: 'active', order: 20 },
+    { key: 'database_pools', labelKey: 'nav.databasePools', groupKey: 'navGroup.database', defaultState: 'active', order: 40 },
   ],
 };
 
