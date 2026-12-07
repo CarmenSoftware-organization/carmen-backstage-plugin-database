@@ -1,4 +1,4 @@
-# backstage-plugin-database
+# carmen-backstage-plugin-database
 
 Database plugin for [Carmen Blue Backstage](https://github.com/CarmenSoftware-organization/carmen-backstage).
 
@@ -8,7 +8,7 @@ registers `plugin.ts` in `src/plugins/registry.ts`.
 ## Install in the host
 
 ```bash
-git submodule add https://github.com/CarmenSoftware-organization/backstage-plugin-database.git src/plugins/database
+git submodule add https://github.com/CarmenSoftware-organization/carmen-backstage-plugin-database.git src/plugins/database
 ```
 
 The mount path must be exactly `src/plugins/database`: the plugin imports core
