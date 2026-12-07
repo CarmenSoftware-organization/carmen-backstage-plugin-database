@@ -1,5 +1,5 @@
 import { useCallback, useRef } from 'react';
-import { useI18n } from '../../hooks/useI18n';
+import { useI18n } from '../../../../hooks/useI18n';
 
 interface PaneDividerProps {
   /** Share of the split region the pane BELOW the divider takes, 0–1. */

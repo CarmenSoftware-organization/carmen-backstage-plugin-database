@@ -1,9 +1,9 @@
 import { Search } from 'lucide-react';
-import { Badge } from '../../components/ui/badge';
-import { Input } from '../../components/ui/input';
-import { cn } from '../../lib/utils';
-import { useI18n } from '../../hooks/useI18n';
-import type { DbObjectKind } from '../../types';
+import { Badge } from '../../../../components/ui/badge';
+import { Input } from '../../../../components/ui/input';
+import { cn } from '../../../../lib/utils';
+import { useI18n } from '../../../../hooks/useI18n';
+import type { DbObjectKind } from '../../../../types';
 import type { FleetRow } from './fleetMatrix';
 
 interface ObjectListProps {

@@ -1,8 +1,8 @@
 import { Play } from 'lucide-react';
-import { Badge } from '../../components/ui/badge';
-import { Button } from '../../components/ui/button';
-import type { BackstageSeedOp } from '../../types';
-import { useI18n } from '../../hooks/useI18n';
+import { Badge } from '../../../../components/ui/badge';
+import { Button } from '../../../../components/ui/button';
+import type { BackstageSeedOp } from '../../../../types';
+import { useI18n } from '../../../../hooks/useI18n';
 
 interface OpRowProps {
   op: BackstageSeedOp;

@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { CheckCircle2, ChevronDown, ChevronRight, Copy, Loader2, Terminal, XCircle } from 'lucide-react';
 import { toast } from 'sonner';
-import { Button } from '../../components/ui/button';
-import { devLog } from '../../utils/errorParser';
-import { lineTone } from '../../utils/logLineTone';
-import { useI18n } from '../../hooks/useI18n';
+import { Button } from '../../../../components/ui/button';
+import { devLog } from '../../../../utils/errorParser';
+import { lineTone } from '../../../../utils/logLineTone';
+import { useI18n } from '../../../../hooks/useI18n';
 import { formatRun, formatRuns } from './runLog';
 import type { RunEntry } from './runLog';
 

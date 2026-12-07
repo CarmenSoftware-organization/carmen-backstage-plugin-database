@@ -4,38 +4,38 @@ import { toast } from 'sonner';
 import {
   Database, RefreshCw, Loader2, Play, Wrench, ChevronDown, ChevronRight, ScanSearch, Sprout,
 } from 'lucide-react';
-import Layout from '../components/Layout';
-import { PageHeader } from '../components/PageHeader';
-import { FetchErrorState } from '../components/FetchErrorState';
-import { Badge } from '../components/ui/badge';
-import { Button } from '../components/ui/button';
-import { Card, CardContent } from '../components/ui/card';
-import { ConfirmDialog } from '../components/ui/confirm-dialog';
-import { DevDebugSheet } from '../components/ui/dev-debug-sheet';
-import { Input } from '../components/ui/input';
-import { Label } from '../components/ui/label';
-import { Skeleton } from '../components/ui/skeleton';
+import Layout from '../../../components/Layout';
+import { PageHeader } from '../../../components/PageHeader';
+import { FetchErrorState } from '../../../components/FetchErrorState';
+import { Badge } from '../../../components/ui/badge';
+import { Button } from '../../../components/ui/button';
+import { Card, CardContent } from '../../../components/ui/card';
+import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
+import { DevDebugSheet } from '../../../components/ui/dev-debug-sheet';
+import { Input } from '../../../components/ui/input';
+import { Label } from '../../../components/ui/label';
+import { Skeleton } from '../../../components/ui/skeleton';
 import {
   Select, SelectContent, SelectItem, SelectTrigger, SelectValue,
-} from '../components/ui/select';
+} from '../../../components/ui/select';
 import backstageMigrationService from '../services/backstageMigrationService';
 import backstageSeedService from '../services/backstageSeedService';
-import type { BusinessUnitOption } from '../hooks/useBusinessUnitSearch';
-import { BuSwitcher } from '../components/BuSwitcher';
+import type { BusinessUnitOption } from '../../../hooks/useBusinessUnitSearch';
+import { BuSwitcher } from '../../../components/BuSwitcher';
 import { OpRow } from './backstageMigration/OpRow';
 import { RunConsole } from './backstageMigration/RunConsole';
 import { useRunLog, splitRaw } from './backstageMigration/runLog';
-import { cn } from '../lib/utils';
-import { migrationStatusCode } from '../utils/migrationError';
-import { parseApiError } from '../utils/errorParser';
-import { useI18n } from '../hooks/useI18n';
-import type { TFunction } from '../i18n/types';
+import { cn } from '../../../lib/utils';
+import { migrationStatusCode } from '../../../utils/migrationError';
+import { parseApiError } from '../../../utils/errorParser';
+import { useI18n } from '../../../hooks/useI18n';
+import type { TFunction } from '../../../i18n/types';
 import type {
   BackstageMigrationStatus,
   BackstageMigrationResolveAction,
   BackstageSeedOp,
   SeedRunEvent,
-} from '../types';
+} from '../../../types';
 
 /**
  * แปลง error ของ platform-migration API เป็น toast ตามความหมายจริงของรหัส

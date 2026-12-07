@@ -1,4 +1,4 @@
-import type { DbObjectFingerprint, DbObjectKind, DbObjectRegistryRow } from '../../types';
+import type { DbObjectFingerprint, DbObjectKind, DbObjectRegistryRow } from '../../../../types';
 
 /** A BU the page compares — only active BUs that have a tenant schema. */
 export interface FleetBu {

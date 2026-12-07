@@ -1,32 +1,32 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Loader2, Save, Trash2 } from 'lucide-react';
 import { toast } from 'sonner';
-import Layout from '../../components/Layout';
-import { PageHeader } from '../../components/PageHeader';
-import { Button } from '../../components/ui/button';
-import { Input } from '../../components/ui/input';
-import { Label } from '../../components/ui/label';
+import Layout from '../../../../components/Layout';
+import { PageHeader } from '../../../../components/PageHeader';
+import { Button } from '../../../../components/ui/button';
+import { Input } from '../../../../components/ui/input';
+import { Label } from '../../../../components/ui/label';
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '../../components/ui/select';
-import { useAuth } from '../../context/AuthContext';
+} from '../../../../components/ui/select';
+import { useAuth } from '../../../../context/AuthContext';
 import sqlQueryService from '../../services/sqlQueryService';
-import type { BusinessUnitOption } from '../../hooks/useBusinessUnitSearch';
+import type { BusinessUnitOption } from '../../../../hooks/useBusinessUnitSearch';
 import { validateSqlSafety, classifyStatements } from '../../utils/sqlValidator';
-import { ConfirmDialog } from '../../components/ui/confirm-dialog';
-import type { DbObjectsResponse, SqlExecuteResult } from '../../types';
+import { ConfirmDialog } from '../../../../components/ui/confirm-dialog';
+import type { DbObjectsResponse, SqlExecuteResult } from '../../../../types';
 import { SqlEditor } from './SqlEditor';
 import { ResultPanel } from './ResultPanel';
 import { DbObjectTree } from './DbObjectTree';
 import { ConnectionBar } from './ConnectionBar';
 import { PaneDivider } from './PaneDivider';
-import { BuSwitcher } from '../../components/BuSwitcher';
-import { useI18n } from '../../hooks/useI18n';
-import type { TKey } from '../../i18n/types';
+import { BuSwitcher } from '../../../../components/BuSwitcher';
+import { useI18n } from '../../../../hooks/useI18n';
+import type { TKey } from '../../../../i18n/types';
 
 // เก็บ TKey ไม่ใช่ข้อความ — const ระดับโมดูลเรียก hook ไม่ได้
 const QUERY_TYPES = [

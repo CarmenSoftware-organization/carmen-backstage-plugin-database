@@ -10,10 +10,10 @@ import {
   Database,
   Table,
 } from 'lucide-react';
-import { Badge } from '../../components/ui/badge';
-import { cn } from '../../lib/utils';
-import type { DbObject, DbObjectsResponse } from '../../types';
-import { useI18n } from '../../hooks/useI18n';
+import { Badge } from '../../../../components/ui/badge';
+import { cn } from '../../../../lib/utils';
+import type { DbObject, DbObjectsResponse } from '../../../../types';
+import { useI18n } from '../../../../hooks/useI18n';
 
 interface DbObjectTreeProps {
   data: DbObjectsResponse | null;

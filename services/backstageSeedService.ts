@@ -1,7 +1,7 @@
-import api from './api';
-import { appSecretHeader } from './appIdentity';
-import { refreshAccessToken } from './tokenRefresh';
-import type { BackstageSeedOp, SeedRunEvent } from '../types';
+import api from '../../../services/api';
+import { appSecretHeader } from '../../../services/appIdentity';
+import { refreshAccessToken } from '../../../services/tokenRefresh';
+import type { BackstageSeedOp, SeedRunEvent } from '../../../types';
 
 // คอนโซล seed และ drift check ของฐานข้อมูลแพลตฟอร์ม
 // ด่านฝั่ง backend เป็นตัวเดียวกับ platform migrations: super-admin (หรือ deploy token)

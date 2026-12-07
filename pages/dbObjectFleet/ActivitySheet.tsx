@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
-import { Button } from '../../components/ui/button';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../components/ui/sheet';
-import { useI18n } from '../../hooks/useI18n';
+import { Button } from '../../../../components/ui/button';
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../../../components/ui/sheet';
+import { useI18n } from '../../../../hooks/useI18n';
 import dbObjectService from '../../services/dbObjectService';
-import type { DbObjectActivityEntry } from '../../types';
+import type { DbObjectActivityEntry } from '../../../../types';
 import { ActivityList } from './ActivityList';
 import { apiErrorMessage } from './fleetRequest';
 

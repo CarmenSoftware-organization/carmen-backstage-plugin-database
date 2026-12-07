@@ -14,11 +14,11 @@ import {
 import { format as sqlFormat } from 'sql-formatter';
 import { toast } from 'sonner';
 import { Play, Wand2, Search as SearchIcon, Eraser, Loader2 } from 'lucide-react';
-import { Button } from '../../components/ui/button';
-import { carmenEditorTheme, carmenHighlightStyle } from '../../lib/codemirrorTheme';
-import type { DbObjectsResponse } from '../../types';
+import { Button } from '../../../../components/ui/button';
+import { carmenEditorTheme, carmenHighlightStyle } from '../../../../lib/codemirrorTheme';
+import type { DbObjectsResponse } from '../../../../types';
 import { countStatements, findStatementAt } from './sqlEditorHelpers';
-import { useI18n } from '../../hooks/useI18n';
+import { useI18n } from '../../../../hooks/useI18n';
 
 interface SqlEditorProps {
   value: string;

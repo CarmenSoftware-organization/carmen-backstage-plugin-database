@@ -1,9 +1,9 @@
 import { ChevronsUpDown, Database } from 'lucide-react';
-import { Button } from '../../components/ui/button';
-import { Badge } from '../../components/ui/badge';
-import type { BusinessUnitOption } from '../../hooks/useBusinessUnitSearch';
-import { buHueColor, buInitials } from '../../utils/buHue';
-import { useI18n } from '../../hooks/useI18n';
+import { Button } from '../../../../components/ui/button';
+import { Badge } from '../../../../components/ui/badge';
+import type { BusinessUnitOption } from '../../../../hooks/useBusinessUnitSearch';
+import { buHueColor, buInitials } from '../../../../utils/buHue';
+import { useI18n } from '../../../../hooks/useI18n';
 
 interface ConnectionBarProps {
   /** The currently connected BU, or null when none is selected yet. */

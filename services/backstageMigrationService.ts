@@ -1,10 +1,10 @@
-import api from './api';
+import api from '../../../services/api';
 import type {
   BackstageMigrationStatus,
   BackstageMigrationDeployResult,
   BackstageMigrationResolveAction,
   BackstageMigrationResolveResult,
-} from '../types';
+} from '../../../types';
 
 // Prisma migrations ของ "platform database" — ฐานข้อมูลกลางที่ทุก cluster ใช้ร่วมกัน
 // คนละโดเมนกับ tenantMigrationService ซึ่งทำงานกับ DB ของ BU ทีละราย

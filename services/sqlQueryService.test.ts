@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import sqlQueryService from './sqlQueryService';
-import api from './api';
+import api from '../../../services/api';
 
-vi.mock('./api', () => ({
+vi.mock('../../../services/api', () => ({
   default: { get: vi.fn(), post: vi.fn(), delete: vi.fn() },
 }));
 

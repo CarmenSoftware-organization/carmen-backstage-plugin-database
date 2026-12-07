@@ -24,7 +24,7 @@ beforeAll(() => {
   }
 });
 
-vi.mock('../../components/Layout', () => ({
+vi.mock('../../../../components/Layout', () => ({
   default: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
 }));
 
@@ -43,11 +43,11 @@ const makeLocalStorage = () => {
 };
 
 const hasPermission = vi.fn();
-vi.mock('../../context/AuthContext', () => ({
+vi.mock('../../../../context/AuthContext', () => ({
   useAuth: () => ({ hasPermission }),
 }));
 
-vi.mock('../../services/businessUnitService', () => ({
+vi.mock('../../../../services/businessUnitService', () => ({
   default: {
     getAll: vi.fn().mockResolvedValue({
       data: [
