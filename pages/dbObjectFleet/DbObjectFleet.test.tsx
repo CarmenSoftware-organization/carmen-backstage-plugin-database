@@ -5,7 +5,12 @@ import { MemoryRouter } from 'react-router-dom';
 import DbObjectFleet from './DbObjectFleet';
 import sqlQueryService from '../../services/sqlQueryService';
 import dbObjectService from '../../services/dbObjectService';
-import type { DbObjectFingerprint, DbObjectRegistryEntry, DbObjectRegistryRow, DbObjectSpec } from '../../../../types';
+import type {
+  DbObjectFingerprint,
+  DbObjectRegistryEntry,
+  DbObjectRegistryRow,
+  DbObjectSpec,
+} from '@carmen/backstage-plugin-sdk/types';
 
 vi.mock('../../../../components/Layout', () => ({
   default: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,

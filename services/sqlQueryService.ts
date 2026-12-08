@@ -1,4 +1,4 @@
-import api from '../../../services/api';
+import { api } from '@carmen/backstage-plugin-sdk/api';
 import type {
   DbObjectsResponse,
   DbObjectDefinition,
@@ -9,7 +9,7 @@ import type {
   DbObjectKind,
   PortableDefinition,
   ApplyPortableDdlResult,
-} from '../../../types';
+} from '@carmen/backstage-plugin-sdk/types';
 
 // The tenant SQL endpoints live under the /api proxy (not /api-system).
 const base = (buCode: string) => `/api/config/${buCode}/sql-query`;

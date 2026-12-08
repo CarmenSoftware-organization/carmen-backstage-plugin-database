@@ -1,10 +1,10 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Download, AlertTriangle, Table as TableIcon, X } from 'lucide-react';
-import { Button } from '../../../../components/ui/button';
-import type { SqlExecuteResult } from '../../../../types';
-import { cn } from '../../../../lib/utils';
-import { useI18n } from '../../../../hooks/useI18n';
+import { Button } from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import { cn } from '@carmen/backstage-plugin-sdk/utils';
+import type { SqlExecuteResult } from '@carmen/backstage-plugin-sdk/types';
 
 interface ResultPanelProps {
   result: SqlExecuteResult | null;

@@ -4,8 +4,8 @@ import { EditorView, lineNumbers } from '@codemirror/view';
 import { syntaxHighlighting } from '@codemirror/language';
 import { sql, PostgreSQL } from '@codemirror/lang-sql';
 import { MergeView, unifiedMergeView } from '@codemirror/merge';
-import { carmenEditorTheme, carmenHighlightStyle } from '../../../../lib/codemirrorTheme';
-import { useMediaQuery } from '../../../../hooks/useMediaQuery';
+import { useMediaQuery } from '@carmen/backstage-plugin-sdk/hooks';
+import { carmenEditorTheme, carmenHighlightStyle } from '@carmen/backstage-plugin-sdk/utils';
 
 interface SqlDiffViewProps {
   /** What the BU has now (left). */

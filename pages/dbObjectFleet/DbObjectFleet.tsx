@@ -1,20 +1,17 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FileUp, History, Layers, Loader2, RefreshCw } from 'lucide-react';
 import { toast } from 'sonner';
-import Layout from '../../../../components/Layout';
-import { PageHeader } from '../../../../components/PageHeader';
-import { EmptyState } from '../../../../components/EmptyState';
-import { Button } from '../../../../components/ui/button';
-import { Card } from '../../../../components/ui/card';
-import { useAuth } from '../../../../context/AuthContext';
-import { useI18n } from '../../../../hooks/useI18n';
+import { Layout, PageHeader, EmptyState, Button, Card } from '@carmen/backstage-plugin-sdk/ui';
+import { useAuth, useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import {
+  fetchAllBusinessUnits,
+  mapWithConcurrency,
+  getErrorDetail,
+  cn,
+} from '@carmen/backstage-plugin-sdk/utils';
+import type { DbObjectKind, DbObjectRegistryRow } from '@carmen/backstage-plugin-sdk/types';
 import sqlQueryService from '../../services/sqlQueryService';
 import dbObjectService from '../../services/dbObjectService';
-import { fetchAllBusinessUnits } from '../../../../utils/fetchAllBusinessUnits';
-import { mapWithConcurrency } from '../../../../utils/concurrent';
-import { getErrorDetail } from '../../../../utils/errorParser';
-import { cn } from '../../../../lib/utils';
-import type { DbObjectKind, DbObjectRegistryRow } from '../../../../types';
 import { ObjectList } from './ObjectList';
 import { ObjectDetail } from './ObjectDetail';
 import { ImportPanel } from './ImportPanel';

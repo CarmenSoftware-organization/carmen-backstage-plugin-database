@@ -1,9 +1,7 @@
 import { ChevronsUpDown, Database } from 'lucide-react';
-import { Button } from '../../../../components/ui/button';
-import { Badge } from '../../../../components/ui/badge';
-import type { BusinessUnitOption } from '../../../../hooks/useBusinessUnitSearch';
-import { buHueColor, buInitials } from '../../../../utils/buHue';
-import { useI18n } from '../../../../hooks/useI18n';
+import { Button, Badge } from '@carmen/backstage-plugin-sdk/ui';
+import { type BusinessUnitOption, useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import { buHueColor, buInitials } from '@carmen/backstage-plugin-sdk/utils';
 
 interface ConnectionBarProps {
   /** The currently connected BU, or null when none is selected yet. */

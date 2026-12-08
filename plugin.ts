@@ -1,6 +1,6 @@
 import { lazy } from 'react';
 import { DatabaseBackup, Database, Layers, Server } from 'lucide-react';
-import type { BackstagePlugin } from '../types';
+import type { BackstagePlugin } from '@carmen/backstage-plugin-sdk';
 
 /**
  * Database plugin — ถอดออกได้โดยลบบรรทัดใน `src/plugins/registry.ts` · ปิดชั่วคราวได้ที่ /backstage/features
@@ -9,7 +9,7 @@ import type { BackstagePlugin } from '../types';
 const plugin: BackstagePlugin = {
   id: 'database',
   name: 'Database',
-  version: '1.0.0',
+  version: '1.0.1',
   routes: [
     {
       path: '/backstage/migrations',

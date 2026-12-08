@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Loader2 } from 'lucide-react';
-import { useI18n } from '../../../../hooks/useI18n';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import type { DbObjectActivityEntry } from '@carmen/backstage-plugin-sdk/types';
 import dbObjectService from '../../services/dbObjectService';
-import type { DbObjectActivityEntry } from '../../../../types';
 import { ActivityList } from './ActivityList';
 
 interface ObjectActivityProps {

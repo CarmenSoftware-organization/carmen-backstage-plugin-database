@@ -1,4 +1,4 @@
-import api from '../../../services/api';
+import { api } from '@carmen/backstage-plugin-sdk/api';
 import type {
   ApplyPortableDdlResult,
   DbObjectActivityDetail,
@@ -11,7 +11,7 @@ import type {
   DbObjectRegistryEntry,
   DbObjectRegistryRow,
   DbObjectSpec,
-} from '../../../types';
+} from '@carmen/backstage-plugin-sdk/types';
 
 // The central registry is platform data, not a BU's: it lives under /api-system.
 const BASE = '/api-system/db-objects';

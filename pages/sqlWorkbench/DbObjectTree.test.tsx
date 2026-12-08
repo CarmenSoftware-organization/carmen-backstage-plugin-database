@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { DbObjectTree } from './DbObjectTree';
-import type { DbObjectsResponse } from '../../../../types';
+import type { DbObjectsResponse } from '@carmen/backstage-plugin-sdk/types';
 
 const data: DbObjectsResponse = {
   tables: [{ schema: 'public', name: 'orders' }],
