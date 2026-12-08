@@ -1,11 +1,17 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
-import { Button } from '../../../../components/ui/button';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../../../components/ui/sheet';
-import { useI18n } from '../../../../hooks/useI18n';
+import {
+  Button,
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import type { DbObjectActivityEntry } from '@carmen/backstage-plugin-sdk/types';
 import dbObjectService from '../../services/dbObjectService';
-import type { DbObjectActivityEntry } from '../../../../types';
 import { ActivityList } from './ActivityList';
 import { apiErrorMessage } from './fleetRequest';
 

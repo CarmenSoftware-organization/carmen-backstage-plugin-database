@@ -1,7 +1,5 @@
-import api from '../../../services/api';
-import { appSecretHeader } from '../../../services/appIdentity';
-import { refreshAccessToken } from '../../../services/tokenRefresh';
-import type { BackstageSeedOp, SeedRunEvent } from '../../../types';
+import { api, appSecretHeader, refreshAccessToken } from '@carmen/backstage-plugin-sdk/api';
+import type { BackstageSeedOp, SeedRunEvent } from '@carmen/backstage-plugin-sdk/types';
 
 // คอนโซล seed และ drift check ของฐานข้อมูลแพลตฟอร์ม
 // ด่านฝั่ง backend เป็นตัวเดียวกับ platform migrations: super-admin (หรือ deploy token)

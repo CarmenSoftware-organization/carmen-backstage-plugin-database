@@ -11,16 +11,25 @@ import {
   XCircle,
 } from 'lucide-react';
 import { toast } from 'sonner';
-import { Badge } from '../../../../components/ui/badge';
-import { Button } from '../../../../components/ui/button';
-import { ConfirmDialog } from '../../../../components/ui/confirm-dialog';
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '../../../../components/ui/dialog';
-import { useI18n } from '../../../../hooks/useI18n';
-import { useUnsavedChanges } from '../../../../hooks/useUnsavedChanges';
+import {
+  Badge,
+  Button,
+  ConfirmDialog,
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n, useUnsavedChanges } from '@carmen/backstage-plugin-sdk/hooks';
+import { mapWithConcurrency } from '@carmen/backstage-plugin-sdk/utils';
+import type {
+  DbObjectDeployLogRow,
+  DbObjectRegistryEntry,
+  DbObjectSpec,
+} from '@carmen/backstage-plugin-sdk/types';
 import sqlQueryService from '../../services/sqlQueryService';
 import dbObjectService from '../../services/dbObjectService';
-import { mapWithConcurrency } from '../../../../utils/concurrent';
-import type { DbObjectDeployLogRow, DbObjectRegistryEntry, DbObjectSpec } from '../../../../types';
 import { SqlEditor } from '../sqlWorkbench/SqlEditor';
 import { SqlDiffView } from './SqlDiffView';
 import { ObjectActivity } from './ObjectActivity';

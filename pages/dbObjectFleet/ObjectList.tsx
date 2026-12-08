@@ -1,9 +1,8 @@
 import { Search } from 'lucide-react';
-import { Badge } from '../../../../components/ui/badge';
-import { Input } from '../../../../components/ui/input';
-import { cn } from '../../../../lib/utils';
-import { useI18n } from '../../../../hooks/useI18n';
-import type { DbObjectKind } from '../../../../types';
+import { Badge, Input } from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import { cn } from '@carmen/backstage-plugin-sdk/utils';
+import type { DbObjectKind } from '@carmen/backstage-plugin-sdk/types';
 import type { FleetRow } from './fleetMatrix';
 
 interface ObjectListProps {

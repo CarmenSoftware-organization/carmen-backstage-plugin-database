@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { ConnectionBar } from './ConnectionBar';
-import type { BusinessUnit } from '../../../../types';
+import type { BusinessUnit } from '@carmen/backstage-plugin-sdk/types';
 
 const bu: BusinessUnit = {
   id: '1',

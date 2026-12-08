@@ -1,13 +1,22 @@
 import { useState } from 'react';
 import { Code2, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
-import { Badge } from '../../../../components/ui/badge';
-import { Button } from '../../../../components/ui/button';
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '../../../../components/ui/dialog';
-import { useI18n } from '../../../../hooks/useI18n';
-import type { TKey } from '../../../../i18n/types';
+import {
+  Badge,
+  Button,
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import type { TKey } from '@carmen/backstage-plugin-sdk/i18n';
+import type {
+  DbObjectActivityEntry,
+  DbObjectActivityOperation,
+} from '@carmen/backstage-plugin-sdk/types';
 import dbObjectService from '../../services/dbObjectService';
-import type { DbObjectActivityEntry, DbObjectActivityOperation } from '../../../../types';
 import { SqlDiffView } from './SqlDiffView';
 import { withStableBodyTag } from './fleetMatrix';
 import { apiErrorMessage } from './fleetRequest';

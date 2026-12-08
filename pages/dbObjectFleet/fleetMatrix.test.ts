@@ -13,7 +13,7 @@ import {
   type BuScan,
   type FleetBu,
 } from './fleetMatrix';
-import type { DbObjectFingerprint, DbObjectRegistryRow } from '../../../../types';
+import type { DbObjectFingerprint, DbObjectRegistryRow } from '@carmen/backstage-plugin-sdk/types';
 
 const bu = (code: string): FleetBu => ({ code, name: code, schema: code });
 const view = (name: string, hash: string): DbObjectFingerprint => ({ type: 'view', name, identity_args: '', hash });

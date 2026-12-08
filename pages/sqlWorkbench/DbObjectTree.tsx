@@ -10,10 +10,10 @@ import {
   Database,
   Table,
 } from 'lucide-react';
-import { Badge } from '../../../../components/ui/badge';
-import { cn } from '../../../../lib/utils';
-import type { DbObject, DbObjectsResponse } from '../../../../types';
-import { useI18n } from '../../../../hooks/useI18n';
+import { Badge } from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import { cn } from '@carmen/backstage-plugin-sdk/utils';
+import type { DbObject, DbObjectsResponse } from '@carmen/backstage-plugin-sdk/types';
 
 interface DbObjectTreeProps {
   data: DbObjectsResponse | null;
